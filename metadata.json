@@ -1,0 +1,5 @@
+{
+  "name": "RubricGuard AI",
+  "description": "A real-time AI grading assistant that validates a professor’s rubric score justification against student submission text, provides live feedback, and monitors scoring consistency.",
+  "requestFramePermissions": []
+}
